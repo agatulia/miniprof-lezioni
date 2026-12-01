@@ -62,32 +62,100 @@
     {
       "tipo": "tocca_mappa",
       "titolo": "Tocca e rispondi – La cellula",
-      "testo": "Tocca il punto numerato richiesto.",
+      "testo": "Tocca direttamente la parte richiesta nel disegno.",
       "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-cell-quiz.png",
       "zone": [
         {
+          "id": "nucleo",
+          "x": 54,
+          "y": 50,
+          "r": 12
+        },
+        {
           "id": "membrana",
-          "x": 18.875,
-          "y": 46.25,
-          "r": 5
+          "type": "rect",
+          "x1": 22,
+          "y1": 48,
+          "x2": 25,
+          "y2": 61
+        },
+        {
+          "id": "membrana",
+          "type": "rect",
+          "x1": 75,
+          "y1": 47,
+          "x2": 78,
+          "y2": 64
+        },
+        {
+          "id": "membrana",
+          "type": "rect",
+          "x1": 44,
+          "y1": 83,
+          "x2": 56,
+          "y2": 87
+        },
+        {
+          "id": "membrana",
+          "type": "rect",
+          "x1": 44,
+          "y1": 21,
+          "x2": 56,
+          "y2": 24
         },
         {
           "id": "citoplasma",
-          "x": 68.75,
-          "y": 51.25,
-          "r": 5
+          "x": 65,
+          "y": 38,
+          "r": 4
         },
         {
-          "id": "nucleo",
-          "x": 50.0,
-          "y": 41.875,
-          "r": 5
+          "id": "citoplasma",
+          "x": 30,
+          "y": 63,
+          "r": 3
+        },
+        {
+          "id": "citoplasma",
+          "x": 59,
+          "y": 27,
+          "r": 3
+        },
+        {
+          "id": "citoplasma",
+          "x": 60,
+          "y": 79,
+          "r": 3
         },
         {
           "id": "organelli",
-          "x": 33.75,
-          "y": 61.25,
-          "r": 5
+          "x": 33,
+          "y": 46,
+          "r": 6
+        },
+        {
+          "id": "organelli",
+          "x": 68,
+          "y": 62,
+          "r": 6
+        },
+        {
+          "id": "organelli",
+          "x": 51,
+          "y": 74,
+          "r": 7
+        },
+        {
+          "id": "organelli",
+          "x": 45,
+          "y": 30,
+          "r": 6
+        },
+        {
+          "id": "organelli",
+          "x": 39,
+          "y": 58,
+          "r": 6
         }
       ],
       "domande": [
@@ -252,6 +320,68 @@
             "Cartilagineo"
           ],
           "corretta": 1
+        }
+      ]
+    },
+    {
+      "tipo": "tocca_mappa",
+      "titolo": "Tocca e rispondi – I tessuti",
+      "testo": "Tocca il riquadro del tessuto richiesto.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-tessuti-quiz.png",
+      "zone": [
+        {
+          "id": "epiteliale",
+          "type": "rect",
+          "x1": 1,
+          "y1": 21,
+          "x2": 49,
+          "y2": 51
+        },
+        {
+          "id": "muscolare",
+          "type": "rect",
+          "x1": 51,
+          "y1": 21,
+          "x2": 99,
+          "y2": 51
+        },
+        {
+          "id": "nervoso",
+          "type": "rect",
+          "x1": 1,
+          "y1": 53,
+          "x2": 49,
+          "y2": 86
+        },
+        {
+          "id": "connettivo",
+          "type": "rect",
+          "x1": 51,
+          "y1": 53,
+          "x2": 99,
+          "y2": 86
+        }
+      ],
+      "domande": [
+        {
+          "q": "Tocca il tessuto epiteliale.",
+          "risposta": "epiteliale",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca il tessuto muscolare.",
+          "risposta": "muscolare",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca il tessuto nervoso.",
+          "risposta": "nervoso",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca il tessuto connettivo.",
+          "risposta": "connettivo",
+          "ok": "Esatto!"
         }
       ]
     },
@@ -525,38 +655,76 @@
     {
       "tipo": "tocca_mappa",
       "titolo": "Tocca e rispondi – Lo scheletro",
-      "testo": "Tocca il punto numerato richiesto.",
+      "testo": "Tocca direttamente la parte richiesta nel disegno.",
       "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-scheletro-quiz.png",
       "zone": [
         {
           "id": "cranio",
-          "x": 50.0,
-          "y": 15.625,
-          "r": 5
+          "type": "rect",
+          "x1": 44,
+          "y1": 19,
+          "x2": 56,
+          "y2": 34
         },
         {
           "id": "gabbia",
-          "x": 43.75,
-          "y": 37.5,
-          "r": 5
+          "type": "rect",
+          "x1": 44,
+          "y1": 36,
+          "x2": 49,
+          "y2": 47
+        },
+        {
+          "id": "gabbia",
+          "type": "rect",
+          "x1": 51,
+          "y1": 36,
+          "x2": 56,
+          "y2": 47
+        },
+        {
+          "id": "gabbia",
+          "type": "rect",
+          "x1": 49,
+          "y1": 37,
+          "x2": 51,
+          "y2": 44
         },
         {
           "id": "colonna",
-          "x": 50.0,
-          "y": 47.75,
-          "r": 5
+          "type": "rect",
+          "x1": 48,
+          "y1": 45,
+          "x2": 52,
+          "y2": 54
         },
         {
           "id": "femore",
-          "x": 41.875,
-          "y": 67.5,
-          "r": 5
+          "type": "rect",
+          "x1": 44,
+          "y1": 56,
+          "x2": 48,
+          "y2": 67
+        },
+        {
+          "id": "femore",
+          "type": "rect",
+          "x1": 52,
+          "y1": 56,
+          "x2": 56,
+          "y2": 67
         },
         {
           "id": "ginocchio",
-          "x": 60.0,
-          "y": 77.5,
-          "r": 5
+          "x": 46,
+          "y": 70,
+          "r": 3
+        },
+        {
+          "id": "ginocchio",
+          "x": 54,
+          "y": 70,
+          "r": 3
         }
       ],
       "domande": [
