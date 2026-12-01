@@ -1,0 +1,838 @@
+{
+  "id": "corpo-umano",
+  "titolo": "Il corpo umano",
+  "materia": "Scienze",
+  "classe": "5 primaria",
+  "catalogo": "5 primaria",
+  "icona": "🧬",
+  "descrizione": "Cellula, DNA, tessuti, sangue, organi, apparati, scheletro e articolazioni.",
+  "attiva": true,
+  "blocchi": [
+    {
+      "tipo": "standard",
+      "titolo": "La cellula",
+      "testo": "La cellula è la più piccola unità vivente. La membrana regola gli scambi con l’esterno; il citoplasma contiene gli organelli, specializzati in funzioni diverse. Il nucleo contiene il DNA e controlla le attività cellulari.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-cell.png",
+      "paroleChiave": [
+        "Membrana",
+        "Citoplasma",
+        "Nucleo",
+        "Organelli"
+      ],
+      "ricorda": [
+        "Membrana",
+        "Citoplasma",
+        "Nucleo",
+        "Organelli"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz – La cellula",
+      "quiz": [
+        {
+          "q": "Dove si trova il DNA?",
+          "risposte": [
+            "Nel nucleo",
+            "Fuori dalla cellula",
+            "Nella membrana"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Che cosa regola gli scambi?",
+          "risposte": [
+            "Membrana",
+            "Nucleo",
+            "DNA"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Dove si trovano gli organelli?",
+          "risposte": [
+            "Nelle ossa",
+            "Fuori dalla cellula",
+            "Nel citoplasma"
+          ],
+          "corretta": 2
+        }
+      ]
+    },
+    {
+      "tipo": "tocca_mappa",
+      "titolo": "Tocca e rispondi – La cellula",
+      "testo": "Tocca il punto numerato richiesto.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-cell-quiz.png",
+      "zone": [
+        {
+          "id": "membrana",
+          "x": 18.875,
+          "y": 46.25,
+          "r": 5
+        },
+        {
+          "id": "citoplasma",
+          "x": 68.75,
+          "y": 51.25,
+          "r": 5
+        },
+        {
+          "id": "nucleo",
+          "x": 50.0,
+          "y": 41.875,
+          "r": 5
+        },
+        {
+          "id": "organelli",
+          "x": 33.75,
+          "y": 61.25,
+          "r": 5
+        }
+      ],
+      "domande": [
+        {
+          "q": "Tocca il nucleo.",
+          "risposta": "nucleo",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca la membrana.",
+          "risposta": "membrana",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca il citoplasma.",
+          "risposta": "citoplasma",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca un organello.",
+          "risposta": "organelli",
+          "ok": "Esatto!"
+        }
+      ]
+    },
+    {
+      "tipo": "standard",
+      "titolo": "DNA e geni",
+      "testo": "Il nucleo contiene i cromosomi, formati da DNA e proteine. Nel DNA si trovano i geni, che contribuiscono a determinare caratteristiche come colore degli occhi, capelli e statura.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-dna.png",
+      "paroleChiave": [
+        "DNA",
+        "Cromosomi",
+        "Geni"
+      ],
+      "ricorda": [
+        "DNA",
+        "Cromosomi",
+        "Geni"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz – DNA e geni",
+      "quiz": [
+        {
+          "q": "Dove si trovano i cromosomi?",
+          "risposte": [
+            "Nella membrana",
+            "Nella pelle",
+            "Nel nucleo"
+          ],
+          "corretta": 2
+        },
+        {
+          "q": "Dove si trovano i geni?",
+          "risposte": [
+            "Nel DNA",
+            "Nella rotula",
+            "Nelle piastrine"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Quale caratteristica è influenzata dai geni?",
+          "risposte": [
+            "Colore degli occhi",
+            "Nome di battesimo",
+            "Lingua studiata"
+          ],
+          "corretta": 0
+        }
+      ]
+    },
+    {
+      "tipo": "standard",
+      "titolo": "I tessuti",
+      "testo": "Gruppi di cellule simili che svolgono una funzione comune formano tessuti. Il tessuto epiteliale riveste; il connettivo sostiene; il cartilagineo è resistente ed elastico; l’adiposo immagazzina energia; l’osseo forma le ossa; il muscolare permette il movimento; il nervoso trasmette segnali.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-tessuti.png",
+      "paroleChiave": [
+        "Epiteliale",
+        "Connettivo",
+        "Cartilagineo",
+        "Adiposo",
+        "Osseo",
+        "Muscolare",
+        "Nervoso"
+      ],
+      "ricorda": [
+        "Epiteliale",
+        "Connettivo",
+        "Cartilagineo",
+        "Adiposo",
+        "Osseo",
+        "Muscolare",
+        "Nervoso"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz – I tessuti",
+      "quiz": [
+        {
+          "q": "Quale tessuto riveste il corpo?",
+          "risposte": [
+            "Osseo",
+            "Epiteliale",
+            "Nervoso"
+          ],
+          "corretta": 1
+        },
+        {
+          "q": "Quale tessuto sostiene gli altri tessuti?",
+          "risposte": [
+            "Muscolare",
+            "Connettivo",
+            "Epiteliale"
+          ],
+          "corretta": 1
+        },
+        {
+          "q": "Quale tessuto forma il padiglione dell’orecchio?",
+          "risposte": [
+            "Osseo",
+            "Cartilagineo",
+            "Adiposo"
+          ],
+          "corretta": 1
+        },
+        {
+          "q": "Quale tessuto accumula grasso?",
+          "risposte": [
+            "Adiposo",
+            "Osseo",
+            "Nervoso"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Quale tessuto forma le ossa?",
+          "risposte": [
+            "Muscolare",
+            "Epiteliale",
+            "Osseo"
+          ],
+          "corretta": 2
+        },
+        {
+          "q": "Quale tessuto si contrae?",
+          "risposte": [
+            "Osseo",
+            "Adiposo",
+            "Muscolare"
+          ],
+          "corretta": 2
+        },
+        {
+          "q": "Quale tessuto trasmette segnali?",
+          "risposte": [
+            "Adiposo",
+            "Nervoso",
+            "Cartilagineo"
+          ],
+          "corretta": 1
+        }
+      ]
+    },
+    {
+      "tipo": "standard",
+      "titolo": "Il sangue",
+      "testo": "Il sangue è un tessuto liquido che trasporta ossigeno, nutrienti e sostanze di rifiuto. I globuli bianchi e gli anticorpi contribuiscono alla difesa; le piastrine alla coagulazione. Il sangue aiuta a mantenere la temperatura corporea.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-sangue.png",
+      "paroleChiave": [
+        "Globuli rossi",
+        "Globuli bianchi",
+        "Piastrine"
+      ],
+      "ricorda": [
+        "Globuli rossi",
+        "Globuli bianchi",
+        "Piastrine"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz – Il sangue",
+      "quiz": [
+        {
+          "q": "Che tipo di tessuto è il sangue?",
+          "risposte": [
+            "Muscolare",
+            "Osseo",
+            "Liquido"
+          ],
+          "corretta": 2
+        },
+        {
+          "q": "Chi contribuisce alla difesa?",
+          "risposte": [
+            "Globuli bianchi",
+            "Ossa",
+            "Cartilagine"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "A che cosa contribuiscono le piastrine?",
+          "risposte": [
+            "Digestione",
+            "Respirazione",
+            "Coagulazione"
+          ],
+          "corretta": 2
+        }
+      ]
+    },
+    {
+      "tipo": "standard",
+      "titolo": "Gli organi",
+      "testo": "Uno o più tessuti che collaborano formano un organo. Gli organi interni non sono visibili dall’esterno. Gli organi vitali sono fondamentali per la vita.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-organi.png",
+      "paroleChiave": [
+        "Tessuti",
+        "Organi",
+        "Organi vitali"
+      ],
+      "ricorda": [
+        "Tessuti",
+        "Organi",
+        "Organi vitali"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz – Gli organi",
+      "quiz": [
+        {
+          "q": "Che cosa forma un organo?",
+          "risposte": [
+            "Solo ossa",
+            "Solo geni",
+            "Tessuti che collaborano"
+          ],
+          "corretta": 2
+        },
+        {
+          "q": "Perché alcuni organi sono vitali?",
+          "risposte": [
+            "Sono tutti uguali",
+            "Sono tutti visibili",
+            "Sono fondamentali per la vita"
+          ],
+          "corretta": 2
+        }
+      ]
+    },
+    {
+      "tipo": "tocca_mappa",
+      "titolo": "Tocca e rispondi – Gli organi",
+      "testo": "Tocca il punto numerato richiesto.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-organi-quiz.png",
+      "zone": [
+        {
+          "id": "cervello",
+          "x": 50.0,
+          "y": 20.0,
+          "r": 5
+        },
+        {
+          "id": "polmoni",
+          "x": 43.75,
+          "y": 36.875,
+          "r": 5
+        },
+        {
+          "id": "cuore",
+          "x": 51.875,
+          "y": 42.5,
+          "r": 5
+        },
+        {
+          "id": "fegato",
+          "x": 45.625,
+          "y": 48.625,
+          "r": 5
+        },
+        {
+          "id": "stomaco",
+          "x": 56.25,
+          "y": 49.375,
+          "r": 5
+        },
+        {
+          "id": "intestino",
+          "x": 50.0,
+          "y": 56.0,
+          "r": 5
+        }
+      ],
+      "domande": [
+        {
+          "q": "Tocca il cervello.",
+          "risposta": "cervello",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca i polmoni.",
+          "risposta": "polmoni",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca il cuore.",
+          "risposta": "cuore",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca lo stomaco.",
+          "risposta": "stomaco",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca l’intestino.",
+          "risposta": "intestino",
+          "ok": "Esatto!"
+        }
+      ]
+    },
+    {
+      "tipo": "standard",
+      "titolo": "Apparati e sistemi",
+      "testo": "Un apparato comprende organi diversi che collaborano per uno scopo comune. Nel quaderno sono elencati respiratorio, digerente, circolatorio, escretore, tegumentario e riproduttore. Un sistema comprende organi simili: scheletrico, muscolare e nervoso.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-apparati.png",
+      "paroleChiave": [
+        "Apparato",
+        "Sistema"
+      ],
+      "ricorda": [
+        "Apparato",
+        "Sistema"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz – Apparati e sistemi",
+      "quiz": [
+        {
+          "q": "Quale è un apparato?",
+          "risposte": [
+            "Nervoso",
+            "Digerente",
+            "Scheletrico"
+          ],
+          "corretta": 1
+        },
+        {
+          "q": "Quale è un sistema?",
+          "risposte": [
+            "Muscolare",
+            "Escretore",
+            "Respiratorio"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Quale apparato comprende i reni?",
+          "risposte": [
+            "Digerente",
+            "Respiratorio",
+            "Escretore"
+          ],
+          "corretta": 2
+        },
+        {
+          "q": "Quale sistema comprende il cervello?",
+          "risposte": [
+            "Scheletrico",
+            "Nervoso",
+            "Muscolare"
+          ],
+          "corretta": 1
+        }
+      ]
+    },
+    {
+      "tipo": "standard",
+      "titolo": "Lo scheletro",
+      "testo": "Le ossa sostengono il corpo e proteggono gli organi. I sali minerali le rendono rigide. Il cranio protegge l’encefalo; la gabbia toracica protegge cuore e polmoni. Il femore è l’osso più lungo del corpo.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-scheletro.png",
+      "paroleChiave": [
+        "Cranio",
+        "Gabbia toracica",
+        "Femore",
+        "Colonna vertebrale"
+      ],
+      "ricorda": [
+        "Cranio",
+        "Gabbia toracica",
+        "Femore",
+        "Colonna vertebrale"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz – Lo scheletro",
+      "quiz": [
+        {
+          "q": "Quale osso è il più lungo?",
+          "risposte": [
+            "Rotula",
+            "Femore",
+            "Cranio"
+          ],
+          "corretta": 1
+        },
+        {
+          "q": "Che cosa protegge l’encefalo?",
+          "risposte": [
+            "Femore",
+            "Cranio",
+            "Gabbia toracica"
+          ],
+          "corretta": 1
+        },
+        {
+          "q": "Che cosa protegge cuore e polmoni?",
+          "risposte": [
+            "Cranio",
+            "Gabbia toracica",
+            "Rotula"
+          ],
+          "corretta": 1
+        }
+      ]
+    },
+    {
+      "tipo": "tocca_mappa",
+      "titolo": "Tocca e rispondi – Lo scheletro",
+      "testo": "Tocca il punto numerato richiesto.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-scheletro-quiz.png",
+      "zone": [
+        {
+          "id": "cranio",
+          "x": 50.0,
+          "y": 15.625,
+          "r": 5
+        },
+        {
+          "id": "gabbia",
+          "x": 43.75,
+          "y": 37.5,
+          "r": 5
+        },
+        {
+          "id": "colonna",
+          "x": 50.0,
+          "y": 47.75,
+          "r": 5
+        },
+        {
+          "id": "femore",
+          "x": 41.875,
+          "y": 67.5,
+          "r": 5
+        },
+        {
+          "id": "ginocchio",
+          "x": 60.0,
+          "y": 77.5,
+          "r": 5
+        }
+      ],
+      "domande": [
+        {
+          "q": "Tocca il cranio.",
+          "risposta": "cranio",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca la gabbia toracica.",
+          "risposta": "gabbia",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca la colonna vertebrale.",
+          "risposta": "colonna",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca il femore.",
+          "risposta": "femore",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca il ginocchio.",
+          "risposta": "ginocchio",
+          "ok": "Esatto!"
+        }
+      ]
+    },
+    {
+      "tipo": "standard",
+      "titolo": "Il ginocchio",
+      "testo": "Le articolazioni collegano le ossa. La spalla è un’articolazione mobile. Nel ginocchio si trovano la rotula, la cartilagine che protegge le estremità delle ossa e la membrana con liquido che facilita il movimento. I legamenti collegano ossa vicine.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-knee.png",
+      "paroleChiave": [
+        "Rotula",
+        "Cartilagine",
+        "Legamenti",
+        "Membrana"
+      ],
+      "ricorda": [
+        "Rotula",
+        "Cartilagine",
+        "Legamenti",
+        "Membrana"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz – Il ginocchio",
+      "quiz": [
+        {
+          "q": "Come si chiama il piccolo osso davanti al ginocchio?",
+          "risposte": [
+            "Rotula",
+            "Cranio",
+            "Femore"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Che cosa protegge le estremità delle ossa?",
+          "risposte": [
+            "Cartilagine",
+            "DNA",
+            "Sangue"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Che cosa collega ossa vicine?",
+          "risposte": [
+            "Legamenti",
+            "Globuli rossi",
+            "Geni"
+          ],
+          "corretta": 0
+        }
+      ]
+    },
+    {
+      "tipo": "tocca_mappa",
+      "titolo": "Tocca e rispondi – Il ginocchio",
+      "testo": "Tocca il punto numerato richiesto.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-knee-quiz.png",
+      "zone": [
+        {
+          "id": "cartilagine",
+          "x": 43.75,
+          "y": 43.75,
+          "r": 5
+        },
+        {
+          "id": "membrana",
+          "x": 51.25,
+          "y": 47.875,
+          "r": 5
+        },
+        {
+          "id": "rotula",
+          "x": 66.875,
+          "y": 47.5,
+          "r": 5
+        },
+        {
+          "id": "legamenti",
+          "x": 31.875,
+          "y": 55.0,
+          "r": 5
+        }
+      ],
+      "domande": [
+        {
+          "q": "Tocca la rotula.",
+          "risposta": "rotula",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca la cartilagine.",
+          "risposta": "cartilagine",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca la zona del liquido articolare.",
+          "risposta": "membrana",
+          "ok": "Esatto!"
+        },
+        {
+          "q": "Tocca il legamento.",
+          "risposta": "legamenti",
+          "ok": "Esatto!"
+        }
+      ]
+    },
+    {
+      "tipo": "standard",
+      "titolo": "La salute della schiena",
+      "testo": "Una posizione scorretta mantenuta a lungo o uno zaino pesante portato su una sola spalla possono provocare mal di schiena. La scoliosi è una curvatura laterale della colonna vertebrale; una spalla può risultare più alta dell’altra.",
+      "immagine": "https://raw.githubusercontent.com/agatulia/miniprof-lezioni/main/images/scienze/corpo-scheletro.png",
+      "paroleChiave": [
+        "Postura",
+        "Scoliosi"
+      ],
+      "ricorda": [
+        "Evita di portare uno zaino pesante su una sola spalla."
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz – La schiena",
+      "quiz": [
+        {
+          "q": "Che cosa può provocare una postura scorretta?",
+          "risposte": [
+            "Crescita dei capelli",
+            "Dolori alla colonna",
+            "Aumento dei geni"
+          ],
+          "corretta": 1
+        },
+        {
+          "q": "Che cos’è la scoliosi?",
+          "risposte": [
+            "Frattura del femore",
+            "Curvatura laterale della colonna",
+            "Infiammazione del sangue"
+          ],
+          "corretta": 1
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titolo": "Quiz finale misto",
+      "quiz": [
+        {
+          "q": "Che cosa formano cellule simili?",
+          "risposte": [
+            "Cromosoma",
+            "Apparato",
+            "Tessuto"
+          ],
+          "corretta": 2
+        },
+        {
+          "q": "Dove si trovano i geni?",
+          "risposte": [
+            "DNA",
+            "Cartilagine",
+            "Rotula"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Quale tessuto permette il movimento?",
+          "risposte": [
+            "Muscolare",
+            "Adiposo",
+            "Epiteliale"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Quale apparato comprende il cuore?",
+          "risposte": [
+            "Circolatorio",
+            "Digerente",
+            "Escretore"
+          ],
+          "corretta": 0
+        },
+        {
+          "q": "Quale osso protegge l’encefalo?",
+          "risposte": [
+            "Rotula",
+            "Femore",
+            "Cranio"
+          ],
+          "corretta": 2
+        },
+        {
+          "q": "Che cosa collega ossa vicine?",
+          "risposte": [
+            "Geni",
+            "Piastrine",
+            "Legamenti"
+          ],
+          "corretta": 2
+        },
+        {
+          "q": "Quale abitudine può causare mal di schiena?",
+          "risposte": [
+            "Zaino pesante su una spalla",
+            "Sedersi correttamente",
+            "Distribuire il peso"
+          ],
+          "corretta": 0
+        }
+      ]
+    },
+    {
+      "tipo": "vero_falso",
+      "titolo": "Ultima sfida",
+      "frasi": [
+        {
+          "testo": "Il sangue è un tessuto liquido.",
+          "valore": true
+        },
+        {
+          "testo": "Il femore è un osso del braccio.",
+          "valore": false
+        },
+        {
+          "testo": "Il nucleo contiene il DNA.",
+          "valore": true
+        },
+        {
+          "testo": "La rotula si trova nel cranio.",
+          "valore": false
+        },
+        {
+          "testo": "I tessuti possono formare organi.",
+          "valore": true
+        }
+      ]
+    }
+  ],
+  "domandePlus": [
+    {
+      "q": "Che cos’è la scoliosi?",
+      "aiuto": "Una curvatura laterale della colonna vertebrale."
+    },
+    {
+      "q": "Qual è la differenza tra apparato e sistema?",
+      "aiuto": "Un apparato comprende organi diversi; un sistema organi simili, secondo la classificazione del quaderno."
+    }
+  ]
+}
