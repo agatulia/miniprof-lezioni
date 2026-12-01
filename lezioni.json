@@ -9,6 +9,19 @@
     "attiva": true,
     "file": "piante.json"
   },
+  
+{
+  "id": "corpo-umano",
+  "file": "corpo-umano.json",
+  "titolo": "Il corpo umano",
+  "materia": "Scienze",
+  "classe": "5 primaria",
+  "catalogo": "5 primaria",
+  "icona": "🧬",
+  "descrizione": "Cellula, DNA, tessuti, sangue, organi, apparati, scheletro e articolazioni.",
+  "attiva": true,
+  "blocchiCount": 24
+},
   {
   "id": "greci-ripasso-verifica",
   "file": "greci-ripasso-verifica.json",
